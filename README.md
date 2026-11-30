@@ -1,18 +1,11 @@
 
-<h1 align="center">Muhammad Luthfi Saputra</h1>
+# Muhammad Luthfi Saputra
 
-<p align="center">
-  <strong>Software Engineer · Backend Development</strong>
-</p>
+#### **Software Engineer · Backend Development**
 
-<p align="center">
-  Building reliable, scalable, and maintainable software.
-</p>
+Building reliable, scalable, and maintainable software.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/muhammadluthfisaputra1926h">LinkedIn</a> ·
-  <a href="mailto:luthfsptr@gmail.com">Email</a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/muhammadluthfisaputra1926h) · [Email](mailto:luthfsptr@gmail.com)
 
 ---
 
@@ -63,12 +56,6 @@ in software engineering and backend development.
 - Python and backend development
 - Database design and transaction management
 - Software testing and deployment
-
-## GitHub Activity
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=luthfisaputra&theme=github-compact&hide_border=true&area=true"/>
-</p>
 
 ---
 
