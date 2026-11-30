@@ -67,8 +67,7 @@ in software engineering and backend development.
 ## GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=luthfisaputra&show_icons=true&theme=transparent&hide_border=true&hide_title=true"/>
-  <img width="40%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=luthfisaputra&layout=compact&theme=transparent&hide_border=true"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=luthfisaputra&theme=github-compact&hide_border=true&area=true"/>
 </p>
 
 ---
