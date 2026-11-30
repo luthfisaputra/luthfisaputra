@@ -1,9 +1,9 @@
 
 # Muhammad Luthfi Saputra
 
-#### **Software Engineer · Backend Development**
+**Software Engineer | Backend Engineering**
 
-Building reliable, scalable, and maintainable software.
+Focused on building reliable, efficient, and maintainable backend systems.
 
 [LinkedIn](https://www.linkedin.com/in/muhammadluthfisaputra1926h) · [Email](mailto:luthfsptr@gmail.com)
 
@@ -11,13 +11,14 @@ Building reliable, scalable, and maintainable software.
 
 ## About Me
 
-Informatics Engineering student with a strong interest
-in software engineering and backend development.
+Informatics Engineering student with a strong interest in
+software engineering, specializing in backend development.
 
-- Developing backend systems using Java and Spring Boot.
-- Expanding my technical skills with Python.
-- Exploring software architecture, database design, and API development.
-- Committed to clean code and engineering best practices.
+Currently developing backend applications using Java and
+Spring Boot while expanding my skills in Python.
+
+I focus on understanding backend fundamentals, designing
+structured systems, and writing clean, maintainable code.
 
 ## Tech Stack
 
@@ -26,7 +27,7 @@ in software engineering and backend development.
 ![Java](https://img.shields.io/badge/Java-18181B?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
 
-**Frameworks & Technologies**
+**Backend Technologies**
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-18181B?style=flat-square&logo=springboot&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST%20API-18181B?style=flat-square)
@@ -36,13 +37,13 @@ in software engineering and backend development.
 ![MySQL](https://img.shields.io/badge/MySQL-18181B?style=flat-square&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=white)
 
-**Developer Tools**
+**Development Tools**
 
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=white)
 
-**Operating Systems**
+**Development Environment**
 
 ![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-18181B?style=flat-square&logo=ubuntu&logoColor=white)
@@ -51,19 +52,19 @@ in software engineering and backend development.
 
 | Project | Description |
 | :--- | :--- |
-| [Library Management API](https://github.com/luthfisaputra/library-management-api) | RESTful API for library management, including CRUD operations, entity relationships, and data validation. |
-| [Mini Banking System](https://github.com/luthfisaputra/mini-banking-system) | Backend system for account management and transaction simulation. |
+| [Library Management API](https://github.com/luthfisaputra/library-management-api) | RESTful API with CRUD operations, entity relationships, and data validation. |
+| [Mini Banking System](https://github.com/luthfisaputra/mini-banking-system) | Account management and banking transaction simulation. |
 | [Book Management System](https://github.com/luthfisaputra/book-management-system) | CRUD web application for managing book records. |
 
 ## Current Focus
 
-- Backend engineering and software architecture
-- Python and backend development
+- Backend development with Java and Python
+- RESTful API design and implementation
+- Authentication and authorization
 - Database design and transaction management
-- Software testing and deployment
+- Backend architecture and clean code
+- Testing and error handling
 
 ---
 
-<p align="center">
-  <sub>Focused on building software that is simple, reliable, and maintainable.</sub>
-</p>
+*Depth over breadth. Fundamentals before complexity.*
