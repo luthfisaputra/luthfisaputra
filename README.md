@@ -42,6 +42,11 @@ in software engineering and backend development.
 ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=white)
 
+**Operating Systems**
+
+![Linux](https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-18181B?style=flat-square&logo=ubuntu&logoColor=white)
+
 ## Featured Projects
 
 | Project | Description |
