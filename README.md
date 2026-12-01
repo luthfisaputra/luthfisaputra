@@ -42,6 +42,7 @@ structured systems, and writing clean, maintainable code.
 ![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-18181B?style=flat-square&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 **Development Environment**
 
